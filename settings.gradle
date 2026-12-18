@@ -1,0 +1,5 @@
+// Dependencies resolve from Google + Maven Central (public repo).
+pluginManagement { repositories { gradlePluginPortal(); google(); mavenCentral() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = 'Kuma'
+include ':app'
