@@ -34,12 +34,12 @@ jobs:
 
       - name: Rename APK
         run: |
-          cp app/build/outputs/apk/release/app-release.apk Kuma_v2_0_5.apk
-          ls -la Kuma_v2_0_5.apk
+          cp app/build/outputs/apk/release/app-release.apk Kuma_v2_0_6.apk
+          ls -la Kuma_v2_0_6.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Kuma_v2_0_5
-          path: Kuma_v2_0_5.apk
+          name: Kuma_v2_0_6
+          path: Kuma_v2_0_6.apk
           if-no-files-found: error
